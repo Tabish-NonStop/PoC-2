@@ -1,0 +1,5 @@
+{
+  "name": "GenomIX - NGS Tertiary Analysis Platform",
+  "description": "An AI-powered SaaS prototype for simplifying Next-Generation Sequencing (NGS) tertiary analysis(vcf to annotations and reports), featuring intelligent workflows, clinical reporting, and variant interpretation.",
+  "requestFramePermissions": []
+}
